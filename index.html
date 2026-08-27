@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find healthy, vet-checked dogs and loving homes across Kenya with Paws & Homes.">
+  <meta name="theme-color" content="#5C4033">
+  <title>Paws & Homes - Find Your Perfect Dog</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-warm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <i class="bi bi-heart-fill text-accent me-2"></i>Paws & Homes
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#dogs">Available Dogs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#how">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Carousel -->
+  <section id="home">
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="hero-slide" style="background-image: url('assets/images/winston.jpeg');">
+            <div class="hero-overlay d-flex align-items-center">
+              <div class="container text-center text-white">
+                <h1 class="display-3 fw-bold mb-3">Find Your New Best Friend</h1>
+                <p class="lead mb-4">We connect loving families with happy, healthy dogs.</p>
+                <a href="#dogs" class="btn btn-accent btn-lg px-5 me-3">Meet Our Dogs</a>
+                <a href="#contact" class="btn btn-outline-light btn-lg px-5">Get in Touch</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="hero-slide" style="background-image: url('assets/images/buddy&sammy.jpeg');">
+            <div class="hero-overlay d-flex align-items-center">
+              <div class="container text-center text-white">
+                <h1 class="display-3 fw-bold mb-3">Loyal Companions Await</h1>
+                <p class="lead mb-4">From playful puppies to gentle giants, find your perfect match.</p>
+                <a href="#dogs" class="btn btn-accent btn-lg px-5 me-3">Browse Dogs</a>
+                <a href="#how" class="btn btn-outline-light btn-lg px-5">How It Works</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="hero-slide" style="background-image: url('assets/images/tank.jpeg');">
+            <div class="hero-overlay d-flex align-items-center">
+              <div class="container text-center text-white">
+                <h1 class="display-3 fw-bold mb-3">Every Dog Deserves a Home</h1>
+                <p class="lead mb-4">Health guaranteed. Vet checked. Ready for you.</p>
+                <a href="#contact" class="btn btn-accent btn-lg px-5 me-3">Contact Us</a>
+                <a href="#dogs" class="btn btn-outline-light btn-lg px-5">See Available Dogs</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="hero-slide" style="background-image: url('assets/images/copper.jpeg');">
+            <div class="hero-overlay d-flex align-items-center">
+              <div class="container text-center text-white">
+                <h1 class="display-3 fw-bold mb-3">Your Family's Next Member</h1>
+                <p class="lead mb-4">15+ adorable dogs waiting for their forever homes.</p>
+                <a href="#dogs" class="btn btn-accent btn-lg px-5 me-3">Meet Them All</a>
+                <a href="#about" class="btn btn-outline-light btn-lg px-5">About Us</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous slide">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next slide">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-label="Show slide 1" aria-current="true"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Show slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Show slide 3"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Show slide 4"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Stats -->
+  <section class="stats-bar py-4 bg-warm text-white">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-md-4 mb-3 mb-md-0">
+          <i class="bi bi-heart-fill fs-1 text-accent"></i>
+          <h3 class="mt-2 mb-0">15+</h3>
+          <p class="mb-0">Happy Dogs</p>
+        </div>
+        <div class="col-md-4 mb-3 mb-md-0">
+          <i class="bi bi-emoji-smile-fill fs-1 text-accent"></i>
+          <h3 class="mt-2 mb-0">100+</h3>
+          <p class="mb-0">Families Served</p>
+        </div>
+        <div class="col-md-4">
+          <i class="bi bi-shield-check fs-1 text-accent"></i>
+          <h3 class="mt-2 mb-0">Vet Checked</h3>
+          <p class="mb-0">Health Guaranteed</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold text-brown">How It Works</h2>
+        <p class="text-muted">Three simple steps to your new best friend</p>
+      </div>
+      <div class="row text-center">
+        <div class="col-md-4 mb-4 mb-md-0">
+          <div class="step-circle mx-auto mb-3">1</div>
+          <h4 class="fw-bold text-brown">Browse Our Dogs</h4>
+          <p class="text-muted">Look through our available dogs. Each profile has photos, breed info, personality traits, and pricing.</p>
+        </div>
+        <div class="col-md-4 mb-4 mb-md-0">
+          <div class="step-circle mx-auto mb-3">2</div>
+          <h4 class="fw-bold text-brown">Inquire & Meet</h4>
+          <p class="text-muted">Fill out our contact form or WhatsApp us. Schedule a visit to meet your potential new family member.</p>
+        </div>
+        <div class="col-md-4">
+          <div class="step-circle mx-auto mb-3">3</div>
+          <h4 class="fw-bold text-brown">Take Them Home</h4>
+          <p class="text-muted">Complete the adoption, get all health records, and welcome your new best friend home!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dogs Catalog -->
+  <section id="dogs" class="py-5 bg-cream">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold text-brown">Available Dogs</h2>
+        <p class="text-muted">Find the perfect companion for your family</p>
+      </div>
+
+      <div class="catalog-tools mb-4">
+        <label for="dogSearch" class="visually-hidden">Search available dogs</label>
+        <div class="input-group">
+          <span class="input-group-text bg-white" aria-hidden="true"><i class="bi bi-search"></i></span>
+          <input type="search" class="form-control" id="dogSearch" placeholder="Search by name or breed" autocomplete="off">
+        </div>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="text-center mb-4">
+        <button class="btn filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button class="btn filter-btn" data-filter="pug" aria-pressed="false">Pugs</button>
+        <button class="btn filter-btn" data-filter="golden" aria-pressed="false">Golden Retrievers</button>
+        <button class="btn filter-btn" data-filter="lab" aria-pressed="false">Labrador</button>
+        <button class="btn filter-btn" data-filter="bulldog" aria-pressed="false">Bulldog</button>
+        <button class="btn filter-btn" data-filter="other" aria-pressed="false">Other Breeds</button>
+      </div>
+
+      <!-- Dog Cards -->
+      <div class="row g-4" id="dogGrid">
+        <!-- Pugs -->
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="pug">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/winston.jpeg">
+              <img src="assets/images/winston.jpeg" class="card-img-top" alt="Winston">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Winston</h5>
+                <span class="badge bg-accent-light">Pug</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 2 yrs</span>
+                <span><i class="bi bi-gender-male"></i> Male</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">Friendly, playful, and loves cuddles. Perfect for apartments.</p>
+              <p class="fw-bold text-accent mb-3">KES 100,000 - 155,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Winston" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Winston</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="pug">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/max.jpeg">
+              <img src="assets/images/max.jpeg" class="card-img-top" alt="Max">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Max</h5>
+                <span class="badge bg-accent-light">Pug</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 1.5 yrs</span>
+                <span><i class="bi bi-gender-male"></i> Male</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">Energetic little guy with a big personality. Loves kids!</p>
+              <p class="fw-bold text-accent mb-3">KES 100,000 - 155,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Max" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Max</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="pug">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/shadow.jpeg">
+              <img src="assets/images/shadow.jpeg" class="card-img-top" alt="Shadow">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Shadow</h5>
+                <span class="badge bg-accent-light">Pug</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 3 yrs</span>
+                <span><i class="bi bi-gender-female"></i> Female</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">Calm and gentle, loves to relax by your side all day.</p>
+              <p class="fw-bold text-accent mb-3">KES 100,000 - 155,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Shadow" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Shadow</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="pug">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/buster.jpeg">
+              <img src="assets/images/buster.jpeg" class="card-img-top" alt="Buster">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Buster</h5>
+                <span class="badge bg-accent-light">Pug</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 1 yr</span>
+                <span><i class="bi bi-gender-male"></i> Male</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">Curious and charming, always ready for an adventure.</p>
+              <p class="fw-bold text-accent mb-3">KES 115,000 - 170,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Buster" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Buster</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="pug">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/relley.jpeg">
+              <img src="assets/images/relley.jpeg" class="card-img-top" alt="Bailey">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Bailey</h5>
+                <span class="badge bg-accent-light">Pug</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 2 yrs</span>
+                <span><i class="bi bi-gender-female"></i> Female</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">Sweet and loyal, Bailey will follow you everywhere.</p>
+              <p class="fw-bold text-accent mb-3">KES 100,000 - 155,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Bailey" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Bailey</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="pug">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/frank.jpeg">
+              <img src="assets/images/frank.jpeg" class="card-img-top" alt="Frank">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Frank</h5>
+                <span class="badge bg-accent-light">Pug</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 4 yrs</span>
+                <span><i class="bi bi-gender-male"></i> Male</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">The class clown of the bunch. Guaranteed to make you smile.</p>
+              <p class="fw-bold text-accent mb-3">KES 100,000 - 155,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Frank" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Frank</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Golden Retrievers -->
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="golden">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/buddy&sammy.jpeg">
+              <img src="assets/images/buddy&sammy.jpeg" class="card-img-top" alt="Buddy and Sammy">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Buddy & Sammy</h5>
+                <span class="badge bg-accent-light">Golden Retriever</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 2 yrs</span>
+                <span><i class="bi bi-gender-male"></i> Males</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">Two inseparable brothers looking for a home together (or separately).</p>
+              <p class="fw-bold text-accent mb-3">KES 155,000 – 260,000 each</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Buddy & Sammy" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Buddy & Sammy</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Labrador -->
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="lab">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/tucker.jpeg">
+              <img src="assets/images/tucker.jpeg" class="card-img-top" alt="Tucker">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Tucker</h5>
+                <span class="badge bg-accent-light">Labrador</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 1.5 yrs</span>
+                <span><i class="bi bi-gender-male"></i> Male</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">Active and obedient, perfect for families who love the outdoors.</p>
+              <p class="fw-bold text-accent mb-3">KES 100,000 - 155,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Tucker" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Tucker</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bulldog -->
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="bulldog">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/tank.jpeg">
+              <img src="assets/images/tank.jpeg" class="card-img-top" alt="Tank">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Tank</h5>
+                <span class="badge bg-accent-light">English Bulldog</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 3 yrs</span>
+                <span><i class="bi bi-gender-male"></i> Male</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">Gentle giant with a heart of gold. Loves naps and treats.</p>
+              <p class="fw-bold text-accent mb-3">KES 230,000 - 450,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Tank" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Tank</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Other Breeds -->
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="other">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/scout.jpeg">
+              <img src="assets/images/scout.jpeg" class="card-img-top" alt="Scout">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Scout</h5>
+                <span class="badge bg-accent-light">Mixed Breed</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 2 yrs</span>
+                <span><i class="bi bi-gender-male"></i> Male</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">The ultimate adventure buddy. Friendly with everyone.</p>
+              <p class="fw-bold text-accent mb-3">KES 50,000 - 90,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Scout" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Scout</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="other">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/rosie.jpeg">
+              <img src="assets/images/rosie.jpeg" class="card-img-top" alt="Rosie">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Rosie</h5>
+                <span class="badge bg-accent-light">Mixed Puppy</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 4 mos</span>
+                <span><i class="bi bi-gender-female"></i> Female</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">Adorable puppy with endless energy and a wagging tail.</p>
+              <p class="fw-bold text-accent mb-3">KES 65,000 – 115,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Rosie" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Rosie</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="other">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/nova.jpeg">
+              <img src="assets/images/nova.jpeg" class="card-img-top" alt="Nova">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Nova</h5>
+                <span class="badge bg-accent-light">Mixed Puppy</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 3 mos</span>
+                <span><i class="bi bi-gender-female"></i> Female</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">Curious and clever, this little one will steal your heart.</p>
+              <p class="fw-bold text-accent mb-3">KES 65,000 – 115,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Nova" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Nova</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="other">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/copper.jpeg">
+              <img src="assets/images/copper.jpeg" class="card-img-top" alt="Copper">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Copper</h5>
+                <span class="badge bg-accent-light">Cavalier King Charles</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 2 yrs</span>
+                <span><i class="bi bi-gender-male"></i> Male</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">Elegant and affectionate, a true lapdog with royal bloodlines.</p>
+              <p class="fw-bold text-accent mb-3">KES 195,000 – 325,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Copper" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Copper</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="other">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/charlie.jpeg">
+              <img src="assets/images/charlie.jpeg" class="card-img-top" alt="Charlie">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Charlie</h5>
+                <span class="badge bg-accent-light">Mixed Puppy</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 5 mos</span>
+                <span><i class="bi bi-gender-male"></i> Male</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">Playful and cuddly, Charlie loves belly rubs and playtime.</p>
+              <p class="fw-bold text-accent mb-3">KES 65,000 – 115,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Charlie" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Charlie</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 dog-card" data-breed="other">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-wrapper" data-lightbox="assets/images/milo.jpeg">
+              <img src="assets/images/milo.jpeg" class="card-img-top" alt="Milo">
+              <div class="img-overlay"><i class="bi bi-zoom-in"></i></div>
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title fw-bold text-brown mb-0">Milo</h5>
+                <span class="badge bg-accent-light">Maltese Mix</span>
+              </div>
+              <div class="dog-details mb-2">
+                <span><i class="bi bi-calendar3"></i> 1 yr</span>
+                <span><i class="bi bi-gender-male"></i> Male</span>
+                <span class="vaccinated"><i class="bi bi-shield-check"></i> Vaccinated</span>
+              </div>
+              <p class="text-muted small">Tiny but mighty! Hypoallergenic and great for small spaces.</p>
+              <p class="fw-bold text-accent mb-3">KES 90,000 - 180,000</p>
+              <button type="button" class="btn btn-accent btn-sm w-100 inq-btn" data-dog="Milo" data-bs-toggle="modal" data-bs-target="#inquiryModal">Inquire About Milo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p id="emptyState" class="text-center text-muted py-5 d-none" role="status">No dogs match your search. Try another name or breed.</p>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold text-brown">Happy Families</h2>
+        <p class="text-muted">What our customers say about us</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body p-4">
+              <div class="text-accent mb-3">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <p class="text-muted fst-italic">"We got Winston from Paws & Homes and he's been the best addition to our family. The process was smooth and the team was so helpful!"</p>
+              <hr>
+              <div class="d-flex align-items-center">
+                <div class="bg-accent rounded-circle d-flex align-items-center justify-content-center text-white fw-bold" style="width:45px;height:45px;">SK</div>
+                <div class="ms-3">
+                  <h6 class="fw-bold mb-0">Sarah K.</h6>
+                  <small class="text-muted">Nairobi</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body p-4">
+              <div class="text-accent mb-3">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <p class="text-muted fst-italic">"Tank is the gentlest dog we've ever owned. He came fully vaccinated and healthy. We couldn't be happier with our experience."</p>
+              <hr>
+              <div class="d-flex align-items-center">
+                <div class="bg-accent rounded-circle d-flex align-items-center justify-content-center text-white fw-bold" style="width:45px;height:45px;">JM</div>
+                <div class="ms-3">
+                  <h6 class="fw-bold mb-0">James M.</h6>
+                  <small class="text-muted">Mombasa</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body p-4">
+              <div class="text-accent mb-3">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <p class="text-muted fst-italic">"We adopted Rosie as a puppy and she's grown into the most loving dog. Paws & Homes truly cares about finding the right homes."</p>
+              <hr>
+              <div class="d-flex align-items-center">
+                <div class="bg-accent rounded-circle d-flex align-items-center justify-content-center text-white fw-bold" style="width:45px;height:45px;">AN</div>
+                <div class="ms-3">
+                  <h6 class="fw-bold mb-0">Alice N.</h6>
+                  <small class="text-muted">Kisumu</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5 bg-cream">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <img src="assets/images/buddy&sammy.jpeg" alt="About us" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-lg-6">
+          <h2 class="fw-bold text-brown">Why Choose Paws & Homes?</h2>
+          <p class="text-muted">We are a family-run pet sales service dedicated to matching wonderful dogs with loving homes across Kenya.</p>
+          <ul class="list-unstyled">
+            <li class="mb-3">
+              <i class="bi bi-check-circle-fill text-accent me-2"></i>
+              All dogs are vet-checked and vaccinated
+            </li>
+            <li class="mb-3">
+              <i class="bi bi-check-circle-fill text-accent me-2"></i>
+              Health guarantee on every pup
+            </li>
+            <li class="mb-3">
+              <i class="bi bi-check-circle-fill text-accent me-2"></i>
+              Lifetime support and advice
+            </li>
+            <li class="mb-3">
+              <i class="bi bi-check-circle-fill text-accent me-2"></i>
+              Transparent breed information
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <h2 class="fw-bold text-brown mb-3">Get in Touch</h2>
+          <p class="text-muted mb-4">Interested in one of our dogs? Fill out the form and we'll get back to you within 24 hours.</p>
+
+          <form id="contactForm">
+            <div class="mb-3">
+              <label for="name" class="form-label fw-bold">Your Name</label>
+              <input type="text" class="form-control" id="name" placeholder="John Doe" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label fw-bold">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="john@example.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="phone" class="form-label fw-bold">Phone Number</label>
+              <input type="tel" class="form-control" id="phone" placeholder="+254 7XX XXX XXX">
+            </div>
+            <div class="mb-3">
+              <label for="dogSelect" class="form-label fw-bold">Which dog interests you?</label>
+              <select class="form-select" id="dogSelect" required>
+                <option value="" selected disabled>Select a dog...</option>
+                <option>Winston (Pug)</option>
+                <option>Max (Pug)</option>
+                <option>Shadow (Pug)</option>
+                <option>Buster (Pug)</option>
+                <option>Bailey (Pug)</option>
+                <option>Frank (Pug)</option>
+                <option>Buddy & Sammy (Golden Retriever)</option>
+                <option>Tucker (Labrador)</option>
+                <option>Tank (English Bulldog)</option>
+                <option>Scout (Mixed Breed)</option>
+                <option>Rosie (Mixed Puppy)</option>
+                <option>Nova (Mixed Puppy)</option>
+                <option>Copper (Cavalier King Charles)</option>
+                <option>Charlie (Mixed Puppy)</option>
+                <option>Milo (Maltese Mix)</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label fw-bold">Message</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Tell us about yourself and why you'd be a great pet parent..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-accent btn-lg w-100">
+              <i class="bi bi-send me-2"></i>Send Inquiry
+            </button>
+          </form>
+
+          <div id="formSuccess" class="alert alert-success mt-3 d-none">
+            <i class="bi bi-check-circle me-2"></i>Thank you! We'll be in touch soon.
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="bg-cream rounded p-4 h-100">
+            <h4 class="fw-bold text-brown mb-4"><i class="bi bi-geo-alt-fill text-accent me-2"></i>Contact Info</h4>
+            <p><i class="bi bi-telephone-fill text-accent me-2"></i>+254 712 345 678</p>
+            <p><i class="bi bi-envelope-fill text-accent me-2"></i>hello@pawsandhomes.co.ke</p>
+            <p><i class="bi bi-geo-alt-fill text-accent me-2"></i>123 Puppy Lane, Nairobi, Kenya</p>
+            <hr>
+            <h5 class="fw-bold text-brown mb-3">Business Hours</h5>
+            <p class="mb-1"><i class="bi bi-clock text-accent me-2"></i>Mon – Fri: 9:00 AM – 6:00 PM</p>
+            <p class="mb-1"><i class="bi bi-clock text-accent me-2"></i>Saturday: 10:00 AM – 4:00 PM</p>
+            <p><i class="bi bi-clock text-accent me-2"></i>Sunday: By appointment</p>
+            <hr>
+            <p class="text-muted small">Visits are by appointment only. We want to make sure each pup meets their perfect family!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-warm text-white py-4">
+    <div class="container text-center">
+      <p class="mb-1"><i class="bi bi-heart-fill text-accent me-2"></i>Paws & Homes</p>
+      <p class="small text-white-50 mb-0">&copy; 2026 Paws & Homes. All rights reserved. Made with love for dogs.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal fade" id="lightboxModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-transparent border-0">
+        <div class="modal-body p-0 text-center">
+          <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close photo viewer"></button>
+          <img id="lightboxImg" src="" class="img-fluid rounded" alt="Dog photo">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Inquiry Modal -->
+  <div class="modal fade" id="inquiryModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg" style="border-radius:16px;">
+        <div class="modal-header bg-warm text-white border-0" style="border-radius:16px 16px 0 0;">
+          <h5 class="modal-title fw-bold">
+            <i class="bi bi-heart-fill text-accent me-2"></i>
+            <span id="inquiryDogName">Inquire About a Dog</span>
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close inquiry form"></button>
+        </div>
+        <div class="modal-body p-4">
+          <form id="inquiryForm">
+            <div class="mb-3">
+              <label for="inqName" class="form-label fw-bold">Your Name</label>
+              <input type="text" class="form-control" id="inqName" placeholder="John Doe" required>
+            </div>
+            <div class="mb-3">
+              <label for="inqEmail" class="form-label fw-bold">Email Address</label>
+              <input type="email" class="form-control" id="inqEmail" placeholder="john@example.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="inqPhone" class="form-label fw-bold">Phone Number</label>
+              <input type="tel" class="form-control" id="inqPhone" placeholder="+254 7XX XXX XXX" required>
+            </div>
+            <div class="mb-3">
+              <label for="inqDog" class="form-label fw-bold">Interested In</label>
+              <input type="text" class="form-control" id="inqDog" readonly style="background-color:#f9f5f0;">
+            </div>
+            <div class="mb-3">
+              <label for="inqMessage" class="form-label fw-bold">Your Message</label>
+              <textarea class="form-control" id="inqMessage" rows="3" placeholder="Tell us a bit about yourself and your home..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-accent btn-lg w-100">
+              <i class="bi bi-send me-2"></i>Send Inquiry
+            </button>
+          </form>
+          <div id="inquirySuccess" class="text-center py-4 d-none">
+            <i class="bi bi-check-circle-fill text-accent" style="font-size:3rem;"></i>
+            <h4 class="fw-bold text-brown mt-3">Inquiry Sent!</h4>
+            <p class="text-muted">We'll get back to you within 24 hours.</p>
+            <button class="btn btn-accent" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/254712345678?text=Hi!%20I'm%20interested%20in%20one%20of%20your%20dogs." target="_blank" rel="noopener noreferrer" class="whatsapp-float" title="Chat on WhatsApp" aria-label="Chat with Paws and Homes on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top" title="Back to top" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

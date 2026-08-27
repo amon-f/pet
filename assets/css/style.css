@@ -1,0 +1,313 @@
+/* Color Palette */
+:root {
+  --warm: #5C4033;
+  --warm-dark: #3E2723;
+  --accent: #E8985E;
+  --accent-light: #F3C7A0;
+  --cream: #FFF8F0;
+  --brown: #4E342E;
+}
+
+/* Base */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+button,
+a,
+.card-img-wrapper,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.bg-warm { background-color: var(--warm); }
+.bg-warm-dark { background-color: var(--warm-dark); }
+.bg-cream { background-color: var(--cream); }
+.bg-accent { background-color: var(--accent); }
+.text-accent { color: var(--accent) !important; }
+.text-brown { color: var(--brown) !important; }
+
+.btn-accent {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+.btn-accent:hover {
+  background-color: #d4833f;
+  border-color: #d4833f;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.badge.bg-accent-light {
+  background-color: var(--accent-light) !important;
+  color: var(--brown) !important;
+}
+
+/* Navbar */
+.navbar {
+  background-color: rgba(92, 64, 51, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 0.8rem 0;
+}
+.navbar-brand { font-size: 1.4rem; }
+.nav-link {
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav-link:hover { color: var(--accent) !important; }
+
+/* Hero Carousel */
+.hero-slide {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+.hero-overlay {
+  height: 100vh;
+  background: linear-gradient(135deg, rgba(62, 39, 35, 0.8), rgba(92, 64, 51, 0.7));
+}
+#heroCarousel .carousel-indicators button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  border: none;
+}
+#heroCarousel .carousel-indicators .active {
+  background-color: #fff;
+  transform: scale(1.2);
+}
+#heroCarousel .carousel-control-prev-icon,
+#heroCarousel .carousel-control-next-icon {
+  width: 50px;
+  height: 50px;
+}
+.carousel-item {
+  transition: transform 0.6s ease-in-out;
+}
+
+/* Stats Bar */
+.stats-bar {
+  border-top: 3px solid var(--accent);
+  border-bottom: 3px solid var(--accent);
+}
+
+/* How It Works */
+.step-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Dog Cards */
+.card {
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15) !important;
+}
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Card Image Wrapper with Lightbox */
+.card-img-wrapper {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.card-img-wrapper .card-img-top {
+  transition: transform 0.3s ease;
+}
+.card-img-wrapper:hover .card-img-top {
+  transform: scale(1.05);
+}
+.img-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  color: #fff;
+  font-size: 2rem;
+}
+.card-img-wrapper:hover .img-overlay {
+  opacity: 1;
+}
+
+/* Dog Details */
+.dog-details {
+  display: flex;
+  gap: 12px;
+  font-size: 0.82rem;
+  color: #777;
+}
+.dog-details i {
+  color: var(--accent);
+  margin-right: 3px;
+}
+.dog-details .vaccinated {
+  color: #28a745;
+}
+
+/* Filter Buttons */
+.filter-btn {
+  background-color: var(--cream);
+  color: var(--brown);
+  border: 2px solid var(--accent-light);
+  margin: 0.2rem;
+  border-radius: 25px;
+  padding: 0.4rem 1.2rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.filter-btn:hover,
+.filter-btn.active {
+  background-color: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+/* Dog card animation */
+.dog-card {
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.dog-card.hidden {
+  opacity: 0;
+  transform: scale(0.8);
+  display: none;
+  pointer-events: none;
+}
+
+.catalog-tools {
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.catalog-tools .input-group-text {
+  color: var(--accent);
+  border-color: var(--accent-light);
+}
+
+.catalog-tools .form-control {
+  border-color: var(--accent-light);
+}
+
+/* Form */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(232, 152, 94, 0.25);
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Section spacing */
+section {
+  scroll-margin-top: 70px;
+}
+
+/* Lightbox Modal */
+#lightboxModal .modal-content {
+  background: rgba(0,0,0,0.8);
+}
+#lightboxImg {
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+/* WhatsApp Float */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #25d366;
+  color: #fff;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+  z-index: 1000;
+  transition: transform 0.3s ease;
+}
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  color: #fff;
+}
+
+/* Back to Top */
+.back-to-top {
+  position: fixed;
+  bottom: 100px;
+  right: 36px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: var(--warm);
+  color: #fff;
+  border: none;
+  font-size: 1.3rem;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 999;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.back-to-top:hover {
+  background-color: var(--accent);
+  transform: translateY(-3px);
+}
+.back-to-top.show {
+  display: flex;
+}
+
+/* Footer */
+footer {
+  border-top: 3px solid var(--accent);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-slide,
+  .hero-overlay { height: 82vh; min-height: 560px; }
+  .hero-slide h1 { font-size: 2rem; }
+  .hero-slide .lead { font-size: 1rem; }
+  .card-img-top { height: 200px; }
+  .step-circle { width: 60px; height: 60px; font-size: 1.5rem; }
+  .whatsapp-float { width: 50px; height: 50px; font-size: 1.5rem; bottom: 20px; right: 20px; }
+  .back-to-top { bottom: 80px; right: 26px; width: 42px; height: 42px; }
+  #dogs .text-center.mb-4 { display: flex; overflow-x: auto; padding-bottom: 0.5rem; white-space: nowrap; }
+  #dogs .filter-btn { flex: 0 0 auto; }
+}
